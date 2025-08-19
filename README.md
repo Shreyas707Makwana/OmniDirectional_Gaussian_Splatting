@@ -92,5 +92,6 @@ The improvements in this project introduce **SSIM-based Adaptive Densification**
 ---
 
 ## **Contributors**
+- **Shreyas Makwana**
 - **Dhruv Bhalodia**
 - **Supervisor: Dr. Deepika Gupta**  
